@@ -18,12 +18,20 @@ language:
 《孤独摇滚！》伊地知虹夏（Ijichi Nijika）的角色 LoRA，为 **MOSS-Image-Base** 训练。
 这是 **MOSS-Image** 架构的 LoRA，不能用于 SD1.5 / SDXL / Illustrious 等模型。
 
+## 下载 / Download
+
+权重与样张托管在 Hugging Face（本 GitHub 仓库仅存放模型卡）：
+
+- 仓库页面：<https://huggingface.co/bolio233/nijika-moss-image-lora>
+- 权重直链：<https://huggingface.co/bolio233/nijika-moss-image-lora/resolve/main/nijika_v11.safetensors>
+- 命令行：`hf download bolio233/nijika-moss-image-lora nijika_v11.safetensors --local-dir .`
+
 ## 文件 / Files
 
 | 文件 | 说明 |
 | --- | --- |
-| `nijika_v11.safetensors` | LoRA 权重（297 MB，dim 32 / alpha 32，UNet-only） |
-| `samples/` | v11 直出样张与对比图（ComfyUI + MOSS-Image-Base） |
+| `nijika_v11.safetensors` | LoRA 权重（297,387,688 字节，dim 32 / alpha 32，UNet-only）；SHA256 `79cfeeee31e25e26889a5e9d7f514835ecafc4df7cd47920c5b9fe49607f5faf` |
+| `samples/` | v11 直出样张与对比图（ComfyUI + MOSS-Image-Base），托管在 HF 仓库 |
 
 ## 使用方法 / Usage
 
@@ -72,17 +80,11 @@ A medium shot of njkchr, a petite teenage girl with bright yellow-blonde hair ti
 
 ## 样张 / Samples
 
-![v11 vs v10](samples/01_v11_vs_v10_compare.jpg)
+样张托管在 HF 仓库 `samples/` 目录：<https://huggingface.co/bolio233/nijika-moss-image-lora/tree/main/samples>
 
-*左：v11 @ seed 9901；中：v11 @ seed 9711；右：v10 @ seed 9901（同提示词）。*
-
-![four angles](samples/02_four_angles.jpg)
-
-*同一角色四个机位/姿势（高角度靠栏杆、侧面 90°、背影回头、蹲姿抱膝）。*
-
-![v11 + SnapRef](samples/03_v11_snapref_compare.jpg)
-
-*左：SnapRef 参考图 + v11；中：仅 v11（3D 低角度提示词）；右：v10 基线；下排为脸部裁切。*
+- `01_v11_vs_v10_compare.jpg`：左 v11 @ seed 9901；中 v11 @ seed 9711；右 v10 @ seed 9901（同提示词）。
+- `02_four_angles.jpg`：同一角色四个机位/姿势（高角度靠栏杆、侧面 90°、背影回头、蹲姿抱膝）。
+- `03_v11_snapref_compare.jpg`：左 SnapRef 参考图 + v11；中 仅 v11（3D 低角度提示词）；右 v10 基线；下排为脸部裁切。
 
 ## 版权与许可 / License & disclaimer
 
